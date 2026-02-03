@@ -1,0 +1,34 @@
+.acf-feathericons-list{
+    max-height:300px;padding: 10px 3px;
+    overflow-y: auto;
+}
+ 
+.acf-feathericons-list .acf-feathericons-container i {
+    cursor: pointer;
+    display:inline-block;
+    font-size: 22px;
+    padding:10px;
+    text-align: center;
+}
+
+.acf-feathericons-list .acf-feathericons-container {
+    border:1px solid #ccc;
+    display:inline-block;
+    margin: 3px;
+    border-radius: 4px;
+}
+
+.acf-feathericons-list .acf-feathericons-container:hover,.acf-feathericons-list .acf-feathericons-container.selected {
+    border:2px solid #0783be;
+}
+
+.acf-feathericons-list-empty {
+    display: flex;
+    display: none;
+    flex-direction: column;
+}
+
+.acf-feathericons-list-empty img {
+    margin: auto;
+    width: 33%;
+}
